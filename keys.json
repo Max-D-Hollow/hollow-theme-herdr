@@ -1,0 +1,12 @@
+{
+  "layout:HollowTheme": {
+    "ctrl-shift-r": "layout.toggle:results",
+    "cmd-shift-r": "layout.toggle:results",
+    "cmd-shift-s": "mod.open:session-search",
+    "ctrl-shift-s": "mod.open:session-search",
+    "cmd-alt-left": "zoom-nav.left",
+    "cmd-alt-right": "zoom-nav.right",
+    "cmd-alt-up": "zoom-nav.up",
+    "cmd-alt-down": "zoom-nav.down"
+  }
+}

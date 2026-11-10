@@ -1,0 +1,6 @@
+{
+  "programs": {
+    "opencode": { "name": "K3n0s", "match": ["opencode"] },
+    "hermes": { "name": "D3dal0", "match": ["hermes"] }
+  }
+}

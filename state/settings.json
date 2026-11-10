@@ -1,0 +1,15 @@
+{
+  "zoom": 1,
+  "sounds": {
+    "enabled": true,
+    "blocked": "sounds/turit-v1.mp3",
+    "done": "sounds/turit-v1.mp3"
+  },
+  "font_ligatures": false,
+  "minimum_contrast": 1,
+  "appearance": "dark",
+  "theme": "HollowTheme",
+  "telemetry": false,
+  "ui_font": "Black Future",
+  "font_size": 13
+}

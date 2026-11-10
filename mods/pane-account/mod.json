@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Cabecera del panel",
+  "cloned_from": {
+    "name": "pane",
+    "version": "0.1.11"
+  }
+}
