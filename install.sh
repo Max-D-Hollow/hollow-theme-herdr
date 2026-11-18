@@ -1,7 +1,5 @@
 #!/bin/bash
-# Instala HollowTheme en un Herdr existente.
-#   ./install.sh          tema, mods, estado y ajustes
-#   ./install.sh --app    además compila e instala la app Invocación
+# Instala HollowTheme en un Herdr existente: tema, mods, estado y ajustes.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
@@ -46,18 +44,6 @@ if command -v herdr-app >/dev/null; then
   herdr-app do '{"name":"app.theme","args":{"name":"HollowTheme"}}' >/dev/null 2>&1 || true
   herdr-app do '{"name":"layout.switch","args":{"name":"HollowTheme"}}' >/dev/null 2>&1 || true
   echo "Tema y layout activados."
-fi
-
-if [ "${1:-}" = "--app" ]; then
-  command -v swiftc >/dev/null || {
-    echo "swiftc no está: instala las Xcode Command Line Tools y repite con --app." >&2
-    exit 1
-  }
-  ( cd "$ROOT/invocacion" && ./build.sh )
-  mkdir -p "$HOME/Applications"
-  rm -rf "$HOME/Applications/Invocacion.app"
-  cp -R "$ROOT/invocacion/bin/Invocacion.app" "$HOME/Applications/"
-  echo "App instalada en ~/Applications/Invocacion.app"
 fi
 
 echo "Listo. Reinicia Herdr si el cambio no aparece solo."

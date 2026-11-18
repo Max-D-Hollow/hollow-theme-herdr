@@ -37,17 +37,6 @@
               "min": 90
             },
             {
-              "id": "invocacion",
-              "type": "block",
-              "content": {
-                "mod": "invocacion"
-              },
-              "size": {
-                "px": 80
-              },
-              "min": 80
-            },
-            {
               "id": "mcp",
               "type": "block",
               "content": {
